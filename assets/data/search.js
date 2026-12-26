@@ -1,10 +1,12 @@
 window.AT_DATA=window.AT_DATA||{};
 AT_DATA.search={p:`Home		Whether agents work for the time they are asked.
+AgentTime v1.1	v1-1/	The earlier results, on 200 tasks.
 Results	results/	Every run on one chart, with filters.
 Agents	agents/	How each agent kept time.
-Benchmarks	benchmarks/	The 18 benchmarks and where agents drift.
-Tasks	tasks/	All 222 tasks and their exact sentence.
-Method	method/	How runs are timed and scored.
+Tasks	tasks/	The 100 tasks of AgentTime 100, from 15 benchmarks.
+v1.1 tasks	v1-1/tasks/	All 222 tasks and their exact sentence.
+Method	method/	The five steps, the prompts and the score.
+v1.1 method	v1-1/method/	How the paper and v1.1 ask, time and score.
 Studies	studies/	Two smaller timing experiments.
 Paper	paper/	The full paper, with its arXiv link.
 Data	data/	Release files, checksums and downloads.`,a:`GPT 6 Astra	gpt-6-astra	Codex

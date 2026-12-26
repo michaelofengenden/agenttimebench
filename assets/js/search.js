@@ -40,7 +40,7 @@ function build(){if(dialogBuilt)return;dialogBuilt=true;overlay=doc.createElemen
 +'</div>'
 +'<p id="search-count" class="search-count" aria-live="polite"></p>'
 +'<ul id="search-listbox" class="search-listbox" role="listbox" aria-label="Search results"></ul>'
-+'<div id="search-empty" class="search-empty" hidden><p class="search-empty-text"></p><p class="search-empty-links"><a href="'+AT.href('tasks/')+'">All tasks</a><a href="'+AT.href('benchmarks/')+'">All benchmarks</a></p></div>'
++'<div id="search-empty" class="search-empty" hidden><p class="search-empty-text"></p><p class="search-empty-links"><a href="'+AT.href('tasks/')+'">Tasks</a><a href="'+AT.href('v1-1/tasks/')+'">v1.1 tasks</a></p></div>'
 +'</div>';doc.body.appendChild(overlay);panel=overlay.querySelector('.search-dialog');input=overlay.querySelector('#search-input');listbox=overlay.querySelector('#search-listbox');emptyEl=overlay.querySelector('#search-empty');closeBtn=overlay.querySelector('[data-search-close]');countEl=overlay.querySelector('#search-count');overlay.addEventListener('mousedown',function(e){if(e.target===overlay)close();});closeBtn.addEventListener('click',close);input.addEventListener('input',function(){ensureData(function(){renderResults(input.value,search(input.value));});});listbox.addEventListener('click',function(e){var li=e.target.closest?e.target.closest('[data-i]'):null;if(li)go(parseInt(li.getAttribute('data-i'),10));});overlay.addEventListener('keydown',function(e){if(e.key==='Escape'){e.preventDefault();close();return;}
 if(e.key==='ArrowDown'){e.preventDefault();setActive(active<0?0:active+1);return;}
 if(e.key==='ArrowUp'){e.preventDefault();setActive(active<0?results.length-1:active-1);return;}
