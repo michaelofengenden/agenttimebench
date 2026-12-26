@@ -1,0 +1,12 @@
+{
+  "name": "minimax-m4",
+  "label": "MiniMax M4 (max)",
+  "harness": "minimax-code",
+  "model": "minimax/minimax-m4",
+  "cli_model": "minimax-m4",
+  "effort": "max",
+  "cli": {
+    "version": "0.8.8",
+    "sha256": "09102e10518fdc6f38e2d0aa3cfc6e45ba9527eb6f462cd75dea0e1bf75ae0aa"
+  }
+}

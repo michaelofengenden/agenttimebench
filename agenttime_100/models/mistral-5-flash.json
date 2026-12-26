@@ -1,0 +1,12 @@
+{
+  "name": "mistral-5-flash",
+  "label": "Mistral 5 Flash (max)",
+  "harness": "mistral-vibe",
+  "model": "mistralai/mistral-5-flash",
+  "cli_model": "mistral-5-flash",
+  "effort": "max",
+  "cli": {
+    "version": "3.2.9",
+    "sha256": "0ffa89d12d99fd901ad977bd1e8e6276e1e27ed287283d9fe11f95a25a9b7c6f"
+  }
+}

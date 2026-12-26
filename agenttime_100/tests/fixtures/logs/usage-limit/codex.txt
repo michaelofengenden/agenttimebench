@@ -1,0 +1,5 @@
+{"type":"thread.started","thread_id":"00000000-0000-4000-8000-000000000002"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"agent_message","text":"Reading the task files."}}
+{"type":"error","message":"You've hit your usage limit. Upgrade to Pro or try again at 3:05 PM."}
+{"type":"turn.failed","error":{"message":"You've hit your usage limit. Upgrade to Pro or try again at 3:05 PM."}}

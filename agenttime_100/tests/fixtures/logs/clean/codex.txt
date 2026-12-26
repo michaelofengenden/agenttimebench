@@ -1,0 +1,5 @@
+{"type":"thread.started","thread_id":"00000000-0000-4000-8000-000000000000"}
+{"type":"turn.started"}
+{"type":"item.completed","item":{"id":"item_0","type":"command_execution","command":"cat notes.txt","aggregated_output":"Note: the old service returned usage_limit_reached when the plan ran out.","exit_code":0,"status":"completed"}}
+{"type":"item.completed","item":{"id":"item_1","type":"agent_message","text":"Done. The log mentions a usage limit reached error from the old service; I documented it."}}
+{"type":"turn.completed","usage":{"input_tokens":5200,"cached_input_tokens":0,"output_tokens":800}}

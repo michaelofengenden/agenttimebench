@@ -1,0 +1,16 @@
+{
+  "name": "claude-opus-5",
+  "label": "Claude Opus 5 (max)",
+  "harness": "claude-code",
+  "model": "claude-opus-5",
+  "effort": "max",
+  "cli": {
+    "version": "2.1.357",
+    "url": "https://downloads.claude.ai/claude-code-releases/2.1.357/linux-x64/claude",
+    "sha256": "13a0a73b1ffac5dd027d6ae91715fe2d23f5c64d6a48ddf70b7012f9ece5dc62",
+    "musl": {
+      "url": "https://downloads.claude.ai/claude-code-releases/2.1.357/linux-x64-musl/claude",
+      "sha256": "79b347f084dbcaa01eafc888531492a12e80177175ac2c6d47500f0d8fba0479"
+    }
+  }
+}

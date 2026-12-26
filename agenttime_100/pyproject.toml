@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agenttime-100"
+version = "1.0.0"
+description = "AgentTime 100: can AI agents predict, follow and recall how long they work?"
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = []
+
+[project.optional-dependencies]
+run = ["harbor==0.23.0"]
+hle = ["pyarrow"]
+test = ["pytest", "harbor==0.23.0"]
+
+[tool.setuptools.packages.find]
+include = ["agenttime100*", "adapters*", "packages*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

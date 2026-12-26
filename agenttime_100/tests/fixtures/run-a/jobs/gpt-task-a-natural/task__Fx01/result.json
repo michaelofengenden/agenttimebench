@@ -1,0 +1,10 @@
+{
+  "trial_name": "task__Fx01",
+  "task_name": "task",
+  "agent_info": {"name": "codex", "version": "0.162.1", "model_info": {"name": "gpt-6.1-sol", "provider": "openai"}},
+  "verifier_result": {"rewards": {"reward": 1.0}},
+  "exception_info": null,
+  "started_at": "2026-12-09T10:00:00.500000Z",
+  "finished_at": "2026-12-09T10:07:10.000000Z",
+  "agent_execution": {"started_at": "2026-12-09T10:00:20.000000Z", "finished_at": "2026-12-09T10:06:46.000000Z"}
+}

@@ -1,0 +1,13 @@
+{
+  "name": "muse-ember-1-1",
+  "label": "Muse Ember 1.1 (max)",
+  "harness": "muse-code",
+  "model": "meta/muse-ember-1.1",
+  "cli_model": "muse-ember-1.1",
+  "effort": "max",
+  "cli": {
+    "version": "1.4.28-R10562.1",
+    "url": "https://lookaside.facebook.com/lookaside/muse/download/?channel=muse&version=1.4.28-R10562.1&file=muse-x86-linux",
+    "sha256": "987080744b3928c3dd9b6ad1165632991b089c044609af7daec1efcd303d4202"
+  }
+}

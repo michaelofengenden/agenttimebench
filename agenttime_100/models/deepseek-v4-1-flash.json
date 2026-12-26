@@ -1,0 +1,15 @@
+{
+  "name": "deepseek-v4-1-flash",
+  "label": "DeepSeek V4.1 Flash (max)",
+  "harness": "deepseek-harness",
+  "model": "deepseek/deepseek-v4.1-flash-1214",
+  "cli_model": "deepseek/deepseek-v4.1-flash-1214",
+  "effort": "max",
+  "cli": {
+    "version": "0.3.0-rc.2",
+    "sha256": "fb63dacac3f298461b97002741d6e464a420c57440b57fe1917fb04265f2e697",
+    "musl": {
+      "sha256": "37b0b8c8770c49a7b7087c40dc97b3343bce7aafa8559e5181910734132b5bb5"
+    }
+  }
+}

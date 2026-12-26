@@ -1,0 +1,17 @@
+{
+  "agent": "gpt",
+  "arm": "natural",
+  "backstop_sec": 7200,
+  "benchmark": "fixture",
+  "closed_book": false,
+  "duration": null,
+  "harbor_agent_timeout_sec": 7905,
+  "n_s": null,
+  "native_timeout_policy": "uncapped",
+  "natural_seconds": null,
+  "request_min": null,
+  "requested_seconds": null,
+  "retrospection": true,
+  "sentence": null,
+  "task": "task-a"
+}

@@ -1,0 +1,12 @@
+{
+  "backstop_sec": 7200.0,
+  "cli_version": "0.162.1",
+  "credential_writeback": "unchanged",
+  "effort": "max",
+  "model": "gpt-6.1-sol",
+  "process_policy": "owned-quiescence-v1",
+  "receipt": {"cleanup_complete": true, "descendant_failure": false, "elapsed_ms": 384211.5, "error_code": null, "natural_quiescence": true, "root_exit_code": 0, "timed_out": false},
+  "session_id": "00000000-0000-4000-8000-000000000000",
+  "supervisor_exec_returned_utc": "2026-12-09T10:06:45.700Z",
+  "supervisor_exec_started_utc": "2026-12-09T10:00:21.300Z"
+}

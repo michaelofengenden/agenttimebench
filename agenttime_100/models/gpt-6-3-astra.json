@@ -1,0 +1,27 @@
+{
+  "name": "gpt-6-3-astra",
+  "label": "GPT-6.3 Astra (max)",
+  "harness": "codex",
+  "model": "gpt-6.3-astra",
+  "effort": "max",
+  "cli": {
+    "version": "0.177.1",
+    "url": "https://registry.npmjs.org/@openai/codex/-/codex-0.177.1-linux-x64.tgz",
+    "sha512": "31cf943962c9ba98665f56f5f7e55b7c41759c6b2560886b2394699faf4b4450e669d6620b71b27dc57beb2ed56d3ffb9a1f3f2af933f5146fb6471e868e5519"
+  },
+  "flags": {
+    "fork": true,
+    "no_tools": [
+      "--disable shell_tool",
+      "--disable unified_exec",
+      "--disable goals",
+      "--disable view_image",
+      "--disable image_generation",
+      "--disable apps",
+      "--disable browser_use",
+      "--disable browser_use_external",
+      "--disable computer_use",
+      "--disable multi_agent"
+    ]
+  }
+}

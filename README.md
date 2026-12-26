@@ -14,6 +14,10 @@ while Fable 5.1 runs long on short requests and stops early on long ones. From
 <a href="https://agenttimebench.com/results/">All runs</a> · <a href="https://agenttimebench.com/method/">Method</a> ·
 <a href="https://huggingface.co/datasets/mofengenden/agenttime-transcripts">Transcripts</a></p>
 
+**AgentTime 100**, the benchmark behind the current leaderboard on [agenttimebench.com](https://agenttimebench.com), is
+in [`agenttime_100/`](agenttime_100/): its code, every run record, and a script that rebuilds the scores. The rest of
+this repository is the paper's.
+
 Code for the paper "AgentTime: Can Agents Estimate and Control Their Own Runtime?". AgentTime tests whether agents in
 their native harnesses can work for a requested duration, forecast how long a task will take them, and estimate
 afterwards how long it took. It has 222 tasks from 18 benchmarks; the main runs use Fable 5.1 in Claude Code and
