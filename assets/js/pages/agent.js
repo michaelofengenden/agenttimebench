@@ -85,7 +85,7 @@ function show(i) {
   const f = typical(D.fc.map((r) => [r[7] * 60, r[4]])), t = typical(D.rt.map((r) => [r[8] * 60, r[4]])), long = D.fc.filter((r) => r[7] * 60 > r[4]).length;
   $('#ag-say').innerHTML = [['Short requests', tell(D.short, 'a quarter of its natural time')], ['Long requests', tell(D.long, 'four times its natural time')], ['Natural pace', `Left alone, its median task took ${dur(med(D.nat.map((r) => r[4])))}. The longest took ${dur(Math.max(...D.nat.map((r) => r[4])))}.`]].map(([h, s]) => `<li><b>${h}</b>${s}</li>`).join('');
   const done = Object.keys(D.tasks).length, all = Object.keys(P.bench).length;
-  $('#ag-note').textContent = done < all ? `This page covers the ${done} of ${all} tasks with all three runs done by 26 Dec 2026.` : `${D.runs.length} runs on ${done} tasks, 13 to 26 Dec 2026.`;
+  $('#ag-note').textContent = done < all ? `This page covers the ${done} of ${all} tasks with all three runs done by 26 Dec 2026.` : `${D.runs.length} runs on ${done} tasks, 13 to 28 Dec 2026.`;
   $('#ag-out').innerHTML = [['Asked for 0.25×', D.short], ['Asked for 4×', D.long]].map(([h, c]) => { const ks = ['on', 'early', 'late', 'stop'].filter((k) => c[k]); return `<div class="ag-out"><h4>${h}</h4><div class="ag-stack" aria-hidden="true">${ks.map((k) => `<i class="k-${k}" style="--n:${c[k]}"></i>`).join('')}</div><ul class="ag-key">${ks.map((k) => `<li class="k-${k}"><i></i><b>${pct(c[k], c.n)}</b> ${SAY[k]}</li>`).join('')}</ul></div>`; }).join('');
   $('#ag-fc-p').textContent = `Typically ${times(f)} off. ${long} of ${D.fc.length} guesses were too long.`;
   $('#ag-rt-p').textContent = `Typically ${times(t)} off, over ${D.rt.length} answers. Vending Bench is left out: its game runs on a simulated calendar.`;
